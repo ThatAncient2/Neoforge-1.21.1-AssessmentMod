@@ -33,6 +33,7 @@ public class AssessmentMod {
     public AssessmentMod(IEventBus modEventBus, ModContainer modContainer) {
 
         //funny logger
+        //for the sake of all Gups, Deli please don't change this or there will be an argument in logs
         LOGGER.info("There are Gups in your game file- WE ARE THE GUPLINGS PLEASE FEED US");
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
