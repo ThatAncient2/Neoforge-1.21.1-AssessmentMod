@@ -43,8 +43,13 @@ public class AssessmentMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        //funny creative tabs
         ModCreativeModeTabs.register(modEventBus);
 
+        //github please let me update the project thanks
+        //will you work now
+
+        //items blocks and entities duh
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModEntities.register(modEventBus);
